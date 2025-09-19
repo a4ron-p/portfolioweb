@@ -1177,7 +1177,7 @@
 
   <div id="portfolio">
     <section id="carousel-section">
-      <h2>Logo Designs (3D Carousel)</h2>
+      <h2>Logo Designs</h2>
       <div class="carousel-wrapper animate-on-scroll fadeInRight">
         <div class="carousel" id="carousel"></div>
         <div class="controls">
@@ -1188,7 +1188,7 @@
     </section>
 
     <section id="slider-section">
-      <h2>Typography Layouts (Curve Dot Slider)</h2>
+      <h2>Typography Layout</h2>
       <div class="slider-container animate-on-scroll fadeInUp">
         <div class="slider-wrapper">
           <div class="image-container" id="slider-image-container"></div>
@@ -1202,7 +1202,7 @@
 
     <!-- FILM TAPE PHOTOGRAPHY SECTION -->
     <section id="photography-section">
-      <h2>Photography Collection (Film Tape)</h2>
+      <h2>Photography Collection</h2>
       <div class="film-tape-container animate-on-scroll fadeInUp">
         <div class="film-strip">
           <div class="film-frames" id="film-frames"></div>
@@ -1216,7 +1216,7 @@
 
     <!-- Timeline Animation Section -->
     <section id="timeline-section">
-      <h2>Picture Timeline (Blend Animation)</h2>
+      <h2>3D Blended Image</h2>
       <div class="timeline-container animate-on-scroll fadeInUp">
         <div class="timeline-line"></div>
         <div class="timeline-items">
